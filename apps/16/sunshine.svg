@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 16 16" version="1.1">
+ <defs>
+   <style id="current-color-scheme" type="text/css">
+   .ColorScheme-Text { color: #ececec; } .ColorScheme-Highlight { color:#5294e2; }
+  </style>
+ </defs>
+ <!-- Sunshine: a rounded-square sun, as drawn for the bar's tray. -->
+ <rect fill="none" stroke="currentColor" class="ColorScheme-Text" x="5.5" y="5.5" width="5" height="5" rx="1.75"/>
+ <path fill="currentColor" class="ColorScheme-Text" d="M7.5 1.5a.5 .5 0 0 1 1 0v1.5a.5 .5 0 0 1-1 0ZM7.5 13a.5 .5 0 0 1 1 0v1.5a.5 .5 0 0 1-1 0ZM1.5 7.5h1.5a.5 .5 0 0 1 0 1h-1.5a.5 .5 0 0 1 0-1ZM13 7.5h1.5a.5 .5 0 0 1 0 1h-1.5a.5 .5 0 0 1 0-1Z"/>
+ <g fill="currentColor" class="ColorScheme-Text">
+  <rect x="3.25" y="3.25" width="1.25" height="1.25" rx=".4"/>
+  <rect x="11.5" y="3.25" width="1.25" height="1.25" rx=".4"/>
+  <rect x="3.25" y="11.5" width="1.25" height="1.25" rx=".4"/>
+  <rect x="11.5" y="11.5" width="1.25" height="1.25" rx=".4"/>
+ </g>
+</svg>
