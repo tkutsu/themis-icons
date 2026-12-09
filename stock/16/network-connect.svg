@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="isolation:isolate" width="16" height="16" viewBox="0 0 16 16">
  <switch>
   <g>
-   <path fill="#F7F7F7" class="ColorScheme-Text" d="M 15.293 0 L 11.793 3.5 L 10.293 2 L 8.293 4 L 5 7.293 L 3 9.293 L 4.5 10.793 L 0 15.293 L 0.707 16 L 5.207 11.5 L 6.707 13 L 8.707 11 L 12 7.707 L 14 5.707 L 12.5 4.207 L 16 0.707 L 15.293 0 Z"/>
+   <path fill="#ececec" class="ColorScheme-Text" d="M 15.293 0 L 11.793 3.5 L 10.293 2 L 8.293 4 L 5 7.293 L 3 9.293 L 4.5 10.793 L 0 15.293 L 0.707 16 L 5.207 11.5 L 6.707 13 L 8.707 11 L 12 7.707 L 14 5.707 L 12.5 4.207 L 16 0.707 L 15.293 0 Z"/>
   </g>
   <foreignObject requiredExtensions="http://ns.gravit.io/">
    <gravitDesigner:gravitElementRef xmlns:gravitDesigner="http://ns.gravit.io/" xlink:href="#0TVSnj4L8zHqAnADvwa4QIVVSgswlM3m"/>
