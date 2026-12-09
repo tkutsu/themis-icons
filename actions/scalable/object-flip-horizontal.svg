@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 48 48">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 48 48">
 <defs>
 <defs
      id="defs4">
@@ -7,9 +7,9 @@
      id="path-main"
      d="m 28.449438,6.963132 0,9.331461 -8.898876,0 0,-9.2696632 L 2,23.215941 19.550562,39.46875 l 0,-9.331461 8.898876,0 0,9.269663 L 46,23.215941 28.449438,6.963132 z" />
 </defs>
-<acyl-settings>
+<g>
 <use id="1" style="fill:#FFF" xlink:href="#path-main" />
 
 
-</acyl-settings>
+</g>
 </svg>
