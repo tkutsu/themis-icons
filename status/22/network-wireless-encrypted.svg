@@ -1,77 +1,77 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 22 22" version="1.1">
  <defs>
   <style id="current-color-scheme" type="text/css">
-   .ColorScheme-Text { color: #ececec; } .ColorScheme-Highlight { color: #1AD6AB; }
+   .ColorScheme-Text { color: #ececec; } .ColorScheme-Highlight { color: #ececec; }
   </style>
   <linearGradient id="arrongin" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop id="stop3" offset="0%" stop-color="#dd9b44"/>
-   <stop id="stop5" offset="100%" stop-color="#ad6c16"/>
+   <stop id="stop3" offset="0%" stop-color="#ececec"/>
+   <stop id="stop5" offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="aurora" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop id="stop8" offset="0%" stop-color="#09D4DF"/>
-   <stop id="stop10" offset="100%" stop-color="#9269F4"/>
+   <stop id="stop8" offset="0%" stop-color="#ececec"/>
+   <stop id="stop10" offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="cyberblue" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop id="stop13" offset="0%" stop-color="#07B3FF"/>
-   <stop id="stop15" offset="100%" stop-color="#007DE8"/>
+   <stop id="stop13" offset="0%" stop-color="#ececec"/>
+   <stop id="stop15" offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="cyberneon" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop id="stop18" offset="0%" stop-color="#0abdc6"/>
-   <stop id="stop20" offset="100%" stop-color="#ea00d9"/>
+   <stop id="stop18" offset="0%" stop-color="#ececec"/>
+   <stop id="stop20" offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="fitdance" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop id="stop23" offset="0%" stop-color="#1AD6AB"/>
-   <stop id="stop25" offset="100%" stop-color="#329DB6"/>
+   <stop id="stop23" offset="0%" stop-color="#ececec"/>
+   <stop id="stop25" offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="oomox" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop id="stop28" offset="0%" stop-color="#efefe7"/>
-   <stop id="stop30" offset="100%" stop-color="#8f8f8b"/>
+   <stop id="stop28" offset="0%" stop-color="#ececec"/>
+   <stop id="stop30" offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="rainblue" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop id="stop33" offset="0%" stop-color="#00F260"/>
-   <stop id="stop35" offset="100%" stop-color="#0575E6"/>
+   <stop id="stop33" offset="0%" stop-color="#ececec"/>
+   <stop id="stop35" offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="redcarbon" x1="0%" x2="100%" y1="0%" y2="100%">
-   <stop id="stop38" offset="0%" stop-color="#FF6D57"/>
-   <stop id="stop40" offset="50%" stop-color="#FF5160"/>
-   <stop id="stop42" offset="100%" stop-color="#F50F22"/>
+   <stop id="stop38" offset="0%" stop-color="#ececec"/>
+   <stop id="stop40" offset="50%" stop-color="#ececec"/>
+   <stop id="stop42" offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="sunrise" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop id="stop45" offset="0%" stop-color="#FF8501"/>
-   <stop id="stop47" offset="100%" stop-color="#FFCB01"/>
+   <stop id="stop45" offset="0%" stop-color="#ececec"/>
+   <stop id="stop47" offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="telinkrin" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop id="stop50" offset="0%" stop-color="#b2ced6"/>
-   <stop id="stop52" offset="100%" stop-color="#6da5b7"/>
+   <stop id="stop50" offset="0%" stop-color="#ececec"/>
+   <stop id="stop52" offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="60spsycho" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop id="stop55" offset="0%" stop-color="#df5940"/>
-   <stop id="stop57" offset="25%" stop-color="#d8d15f"/>
-   <stop id="stop59" offset="50%" stop-color="#e9882a"/>
-   <stop id="stop61" offset="100%" stop-color="#279362"/>
+   <stop id="stop55" offset="0%" stop-color="#ececec"/>
+   <stop id="stop57" offset="25%" stop-color="#ececec"/>
+   <stop id="stop59" offset="50%" stop-color="#ececec"/>
+   <stop id="stop61" offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="90ssummer" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop id="stop64" offset="0%" stop-color="#f618c7"/>
-   <stop id="stop66" offset="20%" stop-color="#94ffab"/>
-   <stop id="stop68" offset="50%" stop-color="#fbfd54"/>
-   <stop id="stop70" offset="100%" stop-color="#0f83ae"/>
+   <stop id="stop64" offset="0%" stop-color="#ececec"/>
+   <stop id="stop66" offset="20%" stop-color="#ececec"/>
+   <stop id="stop68" offset="50%" stop-color="#ececec"/>
+   <stop id="stop70" offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <clipPath id="clipPath5078" clipPathUnits="userSpaceOnUse">
-   <path d="m 160,247 c -7.9134,0 -15.037,2.8117 -20.945,7.1718 l 20.94,22.82 20.78,-22.9 c -5.88,-4.31 -12.93,-7.09 -20.78,-7.09 z" fill="#2095f2"/>
+   <path d="m 160,247 c -7.9134,0 -15.037,2.8117 -20.945,7.1718 l 20.94,22.82 20.78,-22.9 c -5.88,-4.31 -12.93,-7.09 -20.78,-7.09 z" fill="#ececec"/>
   </clipPath>
   <filter style="color-interpolation-filters:sRGB" id="filter5060" width="1.205" height="1.288" x="-.1" y="-.14">
    <feGaussianBlur id="feGaussianBlur49" stdDeviation="1.443"/>
   </filter>
   <clipPath id="clipPath5085" clipPathUnits="userSpaceOnUse">
-   <path d="m 160,247 c -7.9134,0 -15.037,2.8117 -20.945,7.1718 l 20.94,22.82 20.78,-22.9 c -5.88,-4.31 -12.93,-7.09 -20.78,-7.09 z" fill="#2095f2"/>
+   <path d="m 160,247 c -7.9134,0 -15.037,2.8117 -20.945,7.1718 l 20.94,22.82 20.78,-22.9 c -5.88,-4.31 -12.93,-7.09 -20.78,-7.09 z" fill="#ececec"/>
   </clipPath>
   <filter style="color-interpolation-filters:sRGB" id="filter5064" width="1.274" height="1.385" x="-.14" y="-.19">
    <feGaussianBlur id="feGaussianBlur55" stdDeviation="1.443"/>
   </filter>
  </defs>
- <path fill="#4f4f4f" d="M 10.974,4 C 7.0167,4 3.4544,5.4061 0.5,7.5864 L 10.974,18.9984 21.366,7.5464 C 18.423,5.3904 14.901,4.0009 10.974,4.0009 Z"/>
+ <path fill="#ececec" d="M 10.974,4 C 7.0167,4 3.4544,5.4061 0.5,7.5864 L 10.974,18.9984 21.366,7.5464 C 18.423,5.3904 14.901,4.0009 10.974,4.0009 Z"/>
  <path opacity="0.2" filter="url(#filter5060)" d="m 159.9,252.99 c -6.3037,0 -12.154,2.0674 -16.853,5.5589 l 16.941,18.441 16.765,-18.441 c -4.71,-3.49 -10.56,-5.56 -16.86,-5.56 z" clip-path="url(#clipPath5078)" transform="matrix(0.50007,0,0,0.50007,-69.029,-119.52)"/>
- <path fill="#797979" d="m 10.933,6.9962 c -3.1523,0 -6.0779,1.0339 -8.4277,2.7799 L 10.977,18.998 19.361,9.7756 C 17.011,8.0294 14.086,6.9958 10.933,6.9958 Z" />
+ <path fill="#ececec" d="m 10.933,6.9962 c -3.1523,0 -6.0779,1.0339 -8.4277,2.7799 L 10.977,18.998 19.361,9.7756 C 17.011,8.0294 14.086,6.9958 10.933,6.9958 Z" />
  <path opacity="0.2" filter="url(#filter5064)" d="m 159.9,258.99 c -4.7278,0 -9.1156,1.5505 -12.64,4.1692 l 12.706,13.831 12.574,-13.831 c -3.524,-2.6186 -7.9119,-4.1692 -12.64,-4.1692 z" clip-path="url(#clipPath5085)" transform="matrix(0.50007,0,0,0.50007,-69.029,-119.52)" />
  <path fill="url(#oomox)" d="m 10.933,9.997 c -2.3642,0 -4.5585,0.77536 -6.3209,2.0849 l 6.3539,6.916 6.288,-6.916 c -1.762,-1.31 -3.956,-2.0852 -6.321,-2.0852 z"/>
  <path opacity="0.1" fill="currentColor" class="ColorScheme-Text" d="M 10.974,4 C 7.0167,4 3.4544,5.4061 0.5,7.5865 l 0.28129,0.30668 c 2.8994,-2.0658 6.3581,-3.3931 10.193,-3.3931 3.8051,0 7.2256,1.3114 10.112,3.354 l 0.28032,-0.30864 c -2.9439,-2.1558 -6.4659,-3.5453 -10.393,-3.5453 z"/>

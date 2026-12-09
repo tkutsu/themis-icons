@@ -1,68 +1,68 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 24 24" version="1.1">
  <defs>
   <style id="current-color-scheme" type="text/css">
-   .ColorScheme-Text { color: #ececec; } .ColorScheme-Highlight { color: #1AD6AB; }
+   .ColorScheme-Text { color: #ececec; } .ColorScheme-Highlight { color: #ececec; }
   </style>
   <linearGradient id="arrongin" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop offset="0%"   stop-color="#dd9b44"/>
-   <stop offset="100%" stop-color="#ad6c16"/>
+   <stop offset="0%"   stop-color="#ececec"/>
+   <stop offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="aurora" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop offset="0%"    stop-color="#09D4DF"/>
-   <stop offset="100%" stop-color="#9269F4"/>
+   <stop offset="0%"    stop-color="#ececec"/>
+   <stop offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="cyberblue" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop offset="0%"   stop-color="#07B3FF"/>
-   <stop offset="100%" stop-color="#007DE8"/>
+   <stop offset="0%"   stop-color="#ececec"/>
+   <stop offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="cyberneon" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop offset="0%"   stop-color="#0abdc6"/>
-   <stop offset="100%" stop-color="#ea00d9"/>
+   <stop offset="0%"   stop-color="#ececec"/>
+   <stop offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="fitdance" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop offset="0%"   stop-color="#1AD6AB"/>
-   <stop offset="100%" stop-color="#329DB6"/>
+   <stop offset="0%"   stop-color="#ececec"/>
+   <stop offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="oomox" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop offset="0%"   stop-color="#efefe7"/>
-   <stop offset="100%" stop-color="#8f8f8b"/>
+   <stop offset="0%"   stop-color="#ececec"/>
+   <stop offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="rainblue" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop offset="0%"   stop-color="#00F260"/>
-   <stop offset="100%" stop-color="#0575E6"/>
+   <stop offset="0%"   stop-color="#ececec"/>
+   <stop offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="redcarbon" x1="0%" x2="100%" y1="0%" y2="100%">
-   <stop offset="0%"   stop-color="#FF6D57"/>
-   <stop offset="50%"  stop-color="#FF5160"/>
-   <stop offset="100%" stop-color="#F50F22"/>
+   <stop offset="0%"   stop-color="#ececec"/>
+   <stop offset="50%"  stop-color="#ececec"/>
+   <stop offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="sunrise" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop offset="0%"   stop-color="#FF8501"/>
-   <stop offset="100%" stop-color="#FFCB01"/>
+   <stop offset="0%"   stop-color="#ececec"/>
+   <stop offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="telinkrin" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop offset="0%"   stop-color="#b2ced6"/>
-   <stop offset="100%" stop-color="#6da5b7"/>
+   <stop offset="0%"   stop-color="#ececec"/>
+   <stop offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="60spsycho" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop offset="0%"   stop-color="#df5940"/>
-   <stop offset="25%"  stop-color="#d8d15f"/>
-   <stop offset="50%"  stop-color="#e9882a"/>
-   <stop offset="100%" stop-color="#279362"/>
+   <stop offset="0%"   stop-color="#ececec"/>
+   <stop offset="25%"  stop-color="#ececec"/>
+   <stop offset="50%"  stop-color="#ececec"/>
+   <stop offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="90ssummer" x1="0%" x2="0%" y1="0%" y2="100%">
-   <stop offset="0%"   stop-color="#f618c7"/>
-   <stop offset="20%"  stop-color="#94ffab"/>
-   <stop offset="50%"  stop-color="#fbfd54"/>
-   <stop offset="100%" stop-color="#0f83ae"/>
+   <stop offset="0%"   stop-color="#ececec"/>
+   <stop offset="20%"  stop-color="#ececec"/>
+   <stop offset="50%"  stop-color="#ececec"/>
+   <stop offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="pause" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(4,0,0,12,14,5.734)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%"   stop-color="#f06"/>
-   <stop offset="100%" stop-color="#dc1499"/>
+   <stop offset="0%"   stop-color="#ececec"/>
+   <stop offset="100%" stop-color="#ececec"/>
   </linearGradient>
   <linearGradient id="squircle" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(24,0,0,22.401,0,0.533)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%"   stop-color="#4c5561"/>
-   <stop offset="100%" stop-color="#2e3842"/>
+   <stop offset="0%"   stop-color="#ececec"/>
+   <stop offset="100%" stop-color="#ececec"/>
   </linearGradient>
  </defs>
  <path fill="url(#fitdance)" fill-rule="evenodd" d="M 6.469 6 L 6.469 18 C 6.469 18 12.556 15.541 17.531 11.997 C 17.531 11.996 17.529 11.996 17.528 11.994 C 17.528 11.991 17.528 11.991 17.526 11.99 C 17.525 11.988 17.525 11.987 17.523 11.985 C 17.523 11.984 17.523 11.984 17.523 11.982 C 12.276 8.324 6.469 6 6.469 6 L 6.469 6 Z"/>
